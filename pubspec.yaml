@@ -1,0 +1,72 @@
+name: smart_school
+description: Smart School Cafeteria App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  google_sign_in: ^6.2.1
+  sign_in_with_apple: ^6.1.1
+  url_launcher: ^6.3.0
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.7.0
+  cloud_firestore: ^5.6.12
+  firebase_storage: ^12.4.0
+  image_picker: ^1.1.2
+  flutter_image_compress: ^2.3.0
+
+  google_mlkit_face_detection: ^0.13.1
+
+  camera: ^0.11.0
+
+  image: ^4.2.0
+
+  tflite_flutter: ^0.11.0
+
+  collection: ^1.18.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+
+    - assets/images/logo.png
+
+    - assets/images/students.png
+
+    - assets/images/school.png
+
+    - assets/images/parent_login.png
+
+    - assets/images/google.png
+
+    - assets/images/apple.png
+
+    - assets/images/juice.png
+
+    - assets/images/burger.png
+
+    - assets/images/pasta.png
+
+    - assets/images/chocolate_milk.png
+
+    - assets/images/snacks.png
+
+    - assets/images/cake.png
+
+    - assets/images/salad.png
+
+    - assets/images/sandwich.png
+    - assets/images/cafeteria_staff.png
+    - assets/images/staff.png
+    - assets/models/mobilefacenet.tflite
